@@ -1,0 +1,21 @@
+@tailwind utilities;
+
+/* Tipografía principal */
+body, #app {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* Paleta Librería Escolar: #1e3970 (azul marino) + #0d9488 (teal) */
+:root {
+    --p-primary-50: #e8ecf5;
+    --p-primary-100: #c5d0e8;
+    --p-primary-200: #9fb0d9;
+    --p-primary-300: #7990ca;
+    --p-primary-400: #5c77be;
+    --p-primary-500: #1e3970;
+    --p-primary-600: #1a3163;
+    --p-primary-700: #162956;
+    --p-primary-800: #122149;
+    --p-primary-900: #0e193c;
+    --p-primary-950: #0a1128;
+}
